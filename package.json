@@ -1,0 +1,36 @@
+{
+  "name": "ai-core-workshop-js",
+  "version": "1.0.0",
+  "description": "Hands-on SAP AI Core workshop demonstrating various AI capabilities using the SAP Cloud SDK for AI",
+  "author": "SAP",
+  "type": "module",
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "scripts": {
+    "task1": "cds bind --exec -- node 1_ChatCompletion.js",
+    "task2": "cds bind --exec -- node 2_Orchestration.js",
+    "task3": "cds bind --exec -- node 3_StructuredOutputs.js",
+    "task4": "cds bind --exec -- node 4_MultimodalInputs.js",
+    "task5": "cds bind --exec -- node 5_Agent.js"
+  },
+  "dependencies": {
+    "@langchain/core": "1.1.8",
+    "@sap-ai-sdk/ai-api": "^2.5.0",
+    "@sap-ai-sdk/foundation-models": "^2.5.0",
+    "@sap-ai-sdk/langchain": "^2.5.0",
+    "@sap-ai-sdk/orchestration": "^2.5.0",
+    "@sap/cds": "^9.6.4",
+    "langchain": "1.2.3",
+    "zod": "^3.23.0"
+  },
+  "keywords": [
+    "sap",
+    "ai-core",
+    "generative-ai",
+    "llm",
+    "workshop",
+    "langchain",
+    "orchestration"
+  ]
+}
