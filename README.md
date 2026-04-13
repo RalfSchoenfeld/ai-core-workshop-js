@@ -89,15 +89,16 @@ Create a `.cdsrc-private.json` file with your AI Core credentials:
 
 ## 📚 Workshop Tasks
 
-The workshop consists of **8 progressive tasks**, each building on concepts from previous exercises.
+The workshop consists of **6 progressive tasks**, each building on concepts from previous exercises.
 
-|  #  | Task                                         |   Difficulty    | Description                                    |
-| :-: | -------------------------------------------- | :-------------: | ---------------------------------------------- |
-|  1  | [Chat Completion](1_ChatCompletion.js)       |    🟢 Basic     | Basic chat completion with OrchestrationClient |
-|  2  | [Orchestration Features](2_Orchestration.js) | 🟡 Intermediate | Templating, content filtering, data masking    |
-|  3  | [Structured Outputs](3_StructuredOutputs.js) | 🟡 Intermediate | Type-safe JSON responses with Zod schemas      |
-|  4  | [Multimodal Inputs](4_MultimodalInputs.js)   | 🟡 Intermediate | Image analysis with structured output          |
-|  5  | [AI Agent](5_Agent.js)                       |    🔴 Expert    | Tool calling and agent loops                   |
+|  #  | Task                                         |   Difficulty    | Description                                      |
+| :-: | -------------------------------------------- | :-------------: | ------------------------------------------------ |
+|  1  | [Chat Completion](1_ChatCompletion.js)       |    🟢 Basic     | Basic chat completion with OrchestrationClient   |
+|  2  | [Orchestration Features](2_Orchestration.js) | 🟡 Intermediate | Templating, content filtering, data masking      |
+|  3  | [Structured Outputs](3_StructuredOutputs.js) | 🟡 Intermediate | Type-safe JSON responses with Zod schemas        |
+|  4  | [Multimodal Inputs](4_MultimodalInputs.js)   | 🟡 Intermediate | Image analysis with structured output            |
+|  5  | [Handle Documents](5_HandleDocuments.js)     | 🟡 Intermediate | PDF extraction (direct & image-based approaches) |
+|  6  | [AI Agent](6_Agent.js)                       |    🔴 Expert    | Tool calling and agent loops                     |
 
 ## 🏃 Running the Examples
 
